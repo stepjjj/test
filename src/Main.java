@@ -40,7 +40,8 @@ public class Main {
         if (parts.length < 2) {
             throw new Exception("throws Exception //т.к. строка не является математической операцией");
         }
-        if (parts.length > 2);
+        if (parts.length > 2);{throw new Exception("throws Exception //т.к. формат математической операции не удовлетворяет заданию - два операнда и один оператор (+, -, /, *)");
+        }
     }
 
     public static void check(int a, int b) {
